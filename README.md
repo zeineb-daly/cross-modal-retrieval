@@ -3,7 +3,7 @@
 Final project, Computer Vision and Deep Learning (MESIIN595126), ESILV DIA 2 – Topic 5.
 Author: Zeineb Daly
 
-**Status:** baseline, CLIP and the two ablations are done. The failure analysis is not done yet.
+**Status:** baseline, CLIP, ablations and failure analysis are done. Lessons learned, course slides and contributions are still to be written.
 
 ## Task
 
@@ -76,6 +76,40 @@ A wrong template ("a drawing of") lowers the result by 3.6 points.
 The backbone matters more than the template: ViT-L/14 gains 6.9 points but is about 6 times slower per image (loading included).
 
 ![Ablations](figures/ablations.png)
+
+## Failure cases
+
+CLIP ViT-B/32 does not rank the correct image first for 2,276 of the 5,000 captions. In 57% of these failures, the correct image is still in the top 5.
+
+**Selection.** 20 failures were drawn at random with a fixed seed (`results/failure_sample.json`). Five of them were then chosen because they show different problems.
+**Test.** To check each explanation, one detail of the caption is changed and the rank of the correct image is measured again (`results/failure_tests.json`).
+
+![Five failure cases](figures/five_failures.jpg)
+
+| Case | Query | Rank ViT-B/32 | Rank ViT-L/14 |
+|---|---|---|---|
+| 1 | original: a man carrying a sign that says free hug along the sidewalk | 7 | 4 |
+| | without the text: a man carrying a sign along the sidewalk | 28 | 12 |
+| | a man holding up a sign that says free hugs | 3 | 1 |
+| 3 | original: six small children sitting at a desk | 2 | 1 |
+| | without the number: small children sitting at a desk | 2 | 2 |
+| 7 | original: person in gray jacket and blue pants balancing board on handrail | 39 | 4 |
+| | the same + "in the snow at night" | 1 | 1 |
+| 14 | original: a line of spectators at a race | 4 | 5 |
+| | a line of people watching a race from a field | 1 | 1 |
+| 17 | original: a boy and girl playing with buckets in a lawn sprinkler | 117 | 3 |
+| | a boy and girl playing with buckets | 107 | 4 |
+| | the same + "on the grass near the beach" | 20 | 1 |
+
+**Case 1, text in the image.** CLIP returns another man with a sign, but the words on it are different. The words help (without them the rank falls from 7 to 28), but not enough to beat a similar street scene. Possible fix: a larger model, or an OCR score added to the similarity.
+
+**Case 3, counting.** The caption says six children and the first image shows four. Removing "six" does not change the rank with ViT-B/32, so the number has almost no effect. ViT-L/14 finds the correct image. Possible fix: a larger model, or an object detector that counts people to re-rank the top results.
+
+**Case 7, missing information in the caption.** The photo shows a snowboarder at night, but the caption only says "board" and "handrail". CLIP returns a skateboarder, which fits the sentence. With "in the snow at night" the rank goes from 39 to 1, so the caption is the problem more than the model. Possible fix: use several captions for each image, or ask the user for more details.
+
+**Case 14, who does what.** The query is about the spectators, but CLIP returns the racers. The word "race" attracts images of a race, and the role of the people is lost. ViT-L/14 fails too (rank 5), so a larger model is not enough. Describing the action ("watching a race") gives rank 1. Possible fix: re-rank the top 10 with a model that compares the image and the sentence together.
+
+**Case 17, wrong detail and difficult image.** No lawn sprinkler can be seen in the photo, and the first results show children playing with water on grass. But removing the sprinkler only moves the rank from 117 to 107, so the caption is not the only cause: the children are small and dark against a bright beach. ViT-L/14 finds the image at rank 3. Possible fix: a larger model with smaller patches, and cleaner captions.
 
 ### Training curves of the baseline
 

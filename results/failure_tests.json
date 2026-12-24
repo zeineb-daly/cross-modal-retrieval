@@ -1,0 +1,240 @@
+{
+ "1": {
+  "a man carrying a sign that says free hug along the sidewalk": {
+   "clip-vit-base-patch32": {
+    "rank": 7,
+    "expected": 0.278,
+    "wrong_image": 0.309
+   },
+   "clip-vit-large-patch14": {
+    "rank": 4,
+    "expected": 0.239,
+    "wrong_image": 0.211
+   }
+  },
+  "a man holding up a sign that says free hugs": {
+   "clip-vit-base-patch32": {
+    "rank": 3,
+    "expected": 0.286,
+    "wrong_image": 0.295
+   },
+   "clip-vit-large-patch14": {
+    "rank": 1,
+    "expected": 0.257,
+    "wrong_image": 0.193
+   }
+  },
+  "a man holding up a sign": {
+   "clip-vit-base-patch32": {
+    "rank": 8,
+    "expected": 0.264,
+    "wrong_image": 0.291
+   },
+   "clip-vit-large-patch14": {
+    "rank": 1,
+    "expected": 0.259,
+    "wrong_image": 0.198
+   }
+  },
+  "a man carrying a sign along the sidewalk": {
+   "clip-vit-base-patch32": {
+    "rank": 28,
+    "expected": 0.251,
+    "wrong_image": 0.304
+   },
+   "clip-vit-large-patch14": {
+    "rank": 12,
+    "expected": 0.22,
+    "wrong_image": 0.225
+   }
+  }
+ },
+ "3": {
+  "Six small children sitting at a desk": {
+   "clip-vit-base-patch32": {
+    "rank": 2,
+    "expected": 0.296,
+    "wrong_image": 0.316
+   },
+   "clip-vit-large-patch14": {
+    "rank": 1,
+    "expected": 0.242,
+    "wrong_image": 0.221
+   }
+  },
+  "Four small children sitting at a desk": {
+   "clip-vit-base-patch32": {
+    "rank": 6,
+    "expected": 0.271,
+    "wrong_image": 0.31
+   },
+   "clip-vit-large-patch14": {
+    "rank": 4,
+    "expected": 0.225,
+    "wrong_image": 0.228
+   }
+  },
+  "Small children sitting at a desk": {
+   "clip-vit-base-patch32": {
+    "rank": 2,
+    "expected": 0.296,
+    "wrong_image": 0.31
+   },
+   "clip-vit-large-patch14": {
+    "rank": 2,
+    "expected": 0.238,
+    "wrong_image": 0.211
+   }
+  },
+  "Six small children sitting behind a wooden table": {
+   "clip-vit-base-patch32": {
+    "rank": 2,
+    "expected": 0.292,
+    "wrong_image": 0.351
+   },
+   "clip-vit-large-patch14": {
+    "rank": 2,
+    "expected": 0.247,
+    "wrong_image": 0.248
+   }
+  }
+ },
+ "7": {
+  "Person in gray jacket and blue pants balancing board on handrail": {
+   "clip-vit-base-patch32": {
+    "rank": 39,
+    "expected": 0.247,
+    "wrong_image": 0.312
+   },
+   "clip-vit-large-patch14": {
+    "rank": 4,
+    "expected": 0.241,
+    "wrong_image": 0.253
+   }
+  },
+  "Snowboarder in gray jacket and blue pants balancing on handrail": {
+   "clip-vit-base-patch32": {
+    "rank": 1,
+    "expected": 0.302,
+    "wrong_image": 0.3
+   },
+   "clip-vit-large-patch14": {
+    "rank": 1,
+    "expected": 0.302,
+    "wrong_image": 0.27
+   }
+  },
+  "Person in gray jacket and blue pants balancing board on handrail in the snow at night": {
+   "clip-vit-base-patch32": {
+    "rank": 1,
+    "expected": 0.3,
+    "wrong_image": 0.239
+   },
+   "clip-vit-large-patch14": {
+    "rank": 1,
+    "expected": 0.323,
+    "wrong_image": 0.197
+   }
+  }
+ },
+ "14": {
+  "A line of spectators at a race": {
+   "clip-vit-base-patch32": {
+    "rank": 4,
+    "expected": 0.287,
+    "wrong_image": 0.332
+   },
+   "clip-vit-large-patch14": {
+    "rank": 5,
+    "expected": 0.253,
+    "wrong_image": 0.274
+   }
+  },
+  "A line of spectators": {
+   "clip-vit-base-patch32": {
+    "rank": 4,
+    "expected": 0.27,
+    "wrong_image": 0.273
+   },
+   "clip-vit-large-patch14": {
+    "rank": 2,
+    "expected": 0.232,
+    "wrong_image": 0.226
+   }
+  },
+  "A line of people watching a race from a field": {
+   "clip-vit-base-patch32": {
+    "rank": 1,
+    "expected": 0.304,
+    "wrong_image": 0.298
+   },
+   "clip-vit-large-patch14": {
+    "rank": 1,
+    "expected": 0.278,
+    "wrong_image": 0.228
+   }
+  },
+  "A race": {
+   "clip-vit-base-patch32": {
+    "rank": 90,
+    "expected": 0.245,
+    "wrong_image": 0.275
+   },
+   "clip-vit-large-patch14": {
+    "rank": 6,
+    "expected": 0.223,
+    "wrong_image": 0.215
+   }
+  }
+ },
+ "17": {
+  "A boy and girl playing with buckets in a lawn sprinkler": {
+   "clip-vit-base-patch32": {
+    "rank": 117,
+    "expected": 0.236,
+    "wrong_image": 0.368
+   },
+   "clip-vit-large-patch14": {
+    "rank": 3,
+    "expected": 0.274,
+    "wrong_image": 0.288
+   }
+  },
+  "A boy and girl playing with buckets": {
+   "clip-vit-base-patch32": {
+    "rank": 107,
+    "expected": 0.245,
+    "wrong_image": 0.319
+   },
+   "clip-vit-large-patch14": {
+    "rank": 4,
+    "expected": 0.244,
+    "wrong_image": 0.238
+   }
+  },
+  "A boy and girl playing with buckets on the grass near the beach": {
+   "clip-vit-base-patch32": {
+    "rank": 20,
+    "expected": 0.273,
+    "wrong_image": 0.295
+   },
+   "clip-vit-large-patch14": {
+    "rank": 1,
+    "expected": 0.262,
+    "wrong_image": 0.241
+   }
+  },
+  "A lawn sprinkler": {
+   "clip-vit-base-patch32": {
+    "rank": 186,
+    "expected": 0.215,
+    "wrong_image": 0.279
+   },
+   "clip-vit-large-patch14": {
+    "rank": 128,
+    "expected": 0.176,
+    "wrong_image": 0.189
+   }
+  }
+ }
+}
