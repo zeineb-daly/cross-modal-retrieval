@@ -3,12 +3,20 @@
 Final project, Computer Vision and Deep Learning (MESIIN595126), ESILV DIA 2 – Topic 5.
 Author: Zeineb Daly
 
-**Status:** baseline, CLIP, ablations and failure analysis are done. Lessons learned, course slides and contributions are still to be written.
+**Status:** baseline, CLIP, ablations and failure analysis are done. Lessons learned and contributions are still to be written.
 
 ## Task
 
 Given a caption, find the matching image, and given an image, find a matching caption.
 A small model trained from scratch (baseline) is compared with CLIP on the same test images and with the same metrics.
+
+**Link with the course.** The project puts these slides into practice (R. He, *Lecture 3: From Images to Language and Time*):
+
+- Slide 35, *Retrieval with CLIP: Both Directions*: text → image and image → text search in the same space. This is exactly the task studied here.
+- Slide 36, *Failure 1: Counting and Spatial Relations*: one vector per image cannot keep exact counts. Failure case 3 (six children) tests this.
+- Slide 37, *Failure 2: Composition and Negation*: CLIP partly behaves like a bag of words. Failure case 14 (spectators or racers) is an example.
+- Slide 25, *The Contrastive Loss (InfoNCE)*: the loss used to train the baseline.
+- Slide 32, *Prompt Templates Matter*: the starting point of ablation 1.
 
 ## Dataset
 
@@ -34,6 +42,7 @@ The photos come from Flickr, belong to their authors and are used here for resea
 ## Metrics
 
 Recall@1/5/10, MRR (mean reciprocal rank) and MedR (median rank), in both directions, on the 1,000 test images and their 5,000 captions.
+Recall@K is the share of queries with at least one correct result in the top K, as usual in image-caption retrieval. Slide 17 of Lecture 3 defines it as the share of relevant items found. Both are the same for text → image (one correct image), but not for image → text (five correct captions).
 
 ## Results
 
@@ -64,7 +73,7 @@ Text → image. The interval is a 95% bootstrap over the test images.
 | "a photo showing …" | 53.4 | 51.1 – 55.7 | 88.3 |
 | "a drawing of …" | 50.9 | 48.6 – 53.2 | 87.0 |
 
-The captions are already full sentences, so a photo template changes R@1 by about 1 point only, inside the intervals.
+Slide 32 of Lecture 3 says that the prompt can change the accuracy of classification by several points. Here the captions are already full sentences, so a photo template changes R@1 by about 1 point only, inside the intervals.
 A wrong template ("a drawing of") lowers the result by 3.6 points.
 
 | Ablation 2: backbone (caption only) | R@1 | 95% interval | R@10 | Parameters | Time per image (T4) |
