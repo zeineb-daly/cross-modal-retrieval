@@ -1,0 +1,7 @@
+[
+ {"case": 1, "rewrites": ["a man holding up a sign that says free hugs", "a man holding up a sign", "a man carrying a sign along the sidewalk"]},
+ {"case": 3, "rewrites": ["Four small children sitting at a desk", "Small children sitting at a desk", "Six small children sitting behind a wooden table"]},
+ {"case": 7, "rewrites": ["Snowboarder in gray jacket and blue pants balancing on handrail", "Person in gray jacket and blue pants balancing board on handrail in the snow at night"]},
+ {"case": 14, "rewrites": ["A line of spectators", "A line of people watching a race from a field", "A race"]},
+ {"case": 17, "rewrites": ["A boy and girl playing with buckets", "A boy and girl playing with buckets on the grass near the beach", "A lawn sprinkler"]}
+]
