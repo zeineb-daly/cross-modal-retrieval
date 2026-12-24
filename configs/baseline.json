@@ -1,0 +1,15 @@
+{
+  "seed": 0,
+  "image_size": 128,
+  "crop_size": 112,
+  "embed_dim": 256,
+  "word_dim": 256,
+  "min_word_count": 5,
+  "max_words": 30,
+  "batch_size": 128,
+  "epochs": 60,
+  "lr": 0.001,
+  "weight_decay": 0.05,
+  "dropout": 0.3,
+  "patience": 15
+}
