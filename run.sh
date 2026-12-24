@@ -7,3 +7,4 @@ python scripts/download_data.py
 python -m tests.test_metrics
 python -m src.train_baseline "$@"
 python -m src.eval_clip "$@"
+if [ "$1" != "--demo" ]; then python scripts/make_figures.py; fi
