@@ -16,7 +16,7 @@ Flickr8k: 8,091 photos with 5 captions each. The official splits are used: 6,000
 It is small enough to train a model from scratch on one free GPU, and its captions describe everyday scenes.
 
 Licence: the captions are reported as CC BY 3.0 ([source](https://github.com/apple/corenet/blob/main/corenet/data/datasets/multi_modal_img_text/flickr.py)).
-The photos come from Flickr, belong to their authors and are used here for research only, so they are not in this repository.
+The photos come from Flickr, belong to their authors and are used here for research only. The dataset is not in this repository; only a few small photos appear in the failure figure.
 
 ## Baseline
 
