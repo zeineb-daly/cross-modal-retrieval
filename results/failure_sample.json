@@ -1,0 +1,342 @@
+[
+ {
+  "caption_id": 1370,
+  "caption": "a man carrying a sign that says free hug along the sidewalk .",
+  "rank": 7,
+  "expected": "476759700_8911f087f8.jpg",
+  "expected_score": 0.278,
+  "top3": [
+   "2612488996_9450de0e54.jpg",
+   "448658518_eec0b648a6.jpg",
+   "3499720588_c32590108e.jpg"
+  ],
+  "top3_scores": [
+   0.309,
+   0.298,
+   0.29
+  ]
+ },
+ {
+  "caption_id": 1653,
+  "caption": "The dogs run in the snow pulling a sled with a person .",
+  "rank": 4,
+  "expected": "3113322995_13781860f2.jpg",
+  "expected_score": 0.307,
+  "top3": [
+   "2358561039_e215a8d6cd.jpg",
+   "315880837_90db309bab.jpg",
+   "1287073593_f3d2a62455.jpg"
+  ],
+  "top3_scores": [
+   0.313,
+   0.312,
+   0.308
+  ]
+ },
+ {
+  "caption_id": 2269,
+  "caption": "Six small children sitting at a desk .",
+  "rank": 2,
+  "expected": "979383193_0a542a059d.jpg",
+  "expected_score": 0.296,
+  "top3": [
+   "3025549604_38b86198f5.jpg",
+   "979383193_0a542a059d.jpg",
+   "3217910740_d1d61c08ab.jpg"
+  ],
+  "top3_scores": [
+   0.316,
+   0.296,
+   0.291
+  ]
+ },
+ {
+  "caption_id": 360,
+  "caption": "A group of women are performing onstage .",
+  "rank": 2,
+  "expected": "3085226474_62aba51179.jpg",
+  "expected_score": 0.284,
+  "top3": [
+   "880220939_0ef1c37f1f.jpg",
+   "3085226474_62aba51179.jpg",
+   "3585598356_8ce815bbb9.jpg"
+  ],
+  "top3_scores": [
+   0.311,
+   0.284,
+   0.284
+  ]
+ },
+ {
+  "caption_id": 3715,
+  "caption": "A couple looking at a red sculpture",
+  "rank": 2,
+  "expected": "434792818_56375e203f.jpg",
+  "expected_score": 0.309,
+  "top3": [
+   "3207358897_bfa61fa3c6.jpg",
+   "434792818_56375e203f.jpg",
+   "436009777_440c7679a1.jpg"
+  ],
+  "top3_scores": [
+   0.315,
+   0.309,
+   0.274
+  ]
+ },
+ {
+  "caption_id": 1889,
+  "caption": "The climber in red is leading climbers up a long rock face .",
+  "rank": 17,
+  "expected": "189721896_1ffe76d89e.jpg",
+  "expected_score": 0.28,
+  "top3": [
+   "466956209_2ffcea3941.jpg",
+   "197107117_4b438b1872.jpg",
+   "872622575_ba1d3632cc.jpg"
+  ],
+  "top3_scores": [
+   0.321,
+   0.32,
+   0.309
+  ]
+ },
+ {
+  "caption_id": 4382,
+  "caption": "Person in gray jacket and blue pants balancing board on handrail",
+  "rank": 39,
+  "expected": "3287549827_04dec6fb6e.jpg",
+  "expected_score": 0.247,
+  "top3": [
+   "2073105823_6dacade004.jpg",
+   "3562050678_4196a7fff3.jpg",
+   "3518126579_e70e0cbb2b.jpg"
+  ],
+  "top3_scores": [
+   0.312,
+   0.295,
+   0.284
+  ]
+ },
+ {
+  "caption_id": 1264,
+  "caption": "A woman taking pictures of the surf and a child in the foreground .",
+  "rank": 2,
+  "expected": "2393264648_a280744f97.jpg",
+  "expected_score": 0.301,
+  "top3": [
+   "1982852140_56425fa7a2.jpg",
+   "2393264648_a280744f97.jpg",
+   "2333288869_8c01e4c859.jpg"
+  ],
+  "top3_scores": [
+   0.31,
+   0.301,
+   0.301
+  ]
+ },
+ {
+  "caption_id": 3379,
+  "caption": "Man walking through the deep snow at dusk .",
+  "rank": 2,
+  "expected": "400851260_5911898657.jpg",
+  "expected_score": 0.293,
+  "top3": [
+   "1714316707_8bbaa2a2ba.jpg",
+   "400851260_5911898657.jpg",
+   "422763475_0bc814dac6.jpg"
+  ],
+  "top3_scores": [
+   0.294,
+   0.293,
+   0.262
+  ]
+ },
+ {
+  "caption_id": 159,
+  "caption": "These helmeted people are rock climbing outdoors .",
+  "rank": 6,
+  "expected": "3502343542_f9b46688e5.jpg",
+  "expected_score": 0.296,
+  "top3": [
+   "3320356356_1497e53f80.jpg",
+   "544576742_283b65fa0d.jpg",
+   "997722733_0cb5439472.jpg"
+  ],
+  "top3_scores": [
+   0.312,
+   0.301,
+   0.3
+  ]
+ },
+ {
+  "caption_id": 4937,
+  "caption": "a kid standing in the middle of a dirt road",
+  "rank": 2,
+  "expected": "1386964743_9e80d96b05.jpg",
+  "expected_score": 0.28,
+  "top3": [
+   "448252603_7d928c900e.jpg",
+   "1386964743_9e80d96b05.jpg",
+   "566397227_a469e9e415.jpg"
+  ],
+  "top3_scores": [
+   0.312,
+   0.28,
+   0.278
+  ]
+ },
+ {
+  "caption_id": 1953,
+  "caption": "Two women are reaching with sticks for a ball during a sports game .",
+  "rank": 5,
+  "expected": "3017521547_f5ef8848e3.jpg",
+  "expected_score": 0.278,
+  "top3": [
+   "3234115903_f4dfc8fc75.jpg",
+   "3186412658_2ab2ebd397.jpg",
+   "3138399980_d6ab8b2272.jpg"
+  ],
+  "top3_scores": [
+   0.297,
+   0.29,
+   0.29
+  ]
+ },
+ {
+  "caption_id": 283,
+  "caption": "two small children happily playing on a tire swing .",
+  "rank": 2,
+  "expected": "3453259666_9ecaa8bb4b.jpg",
+  "expected_score": 0.328,
+  "top3": [
+   "136644343_0e2b423829.jpg",
+   "3453259666_9ecaa8bb4b.jpg",
+   "909191414_1cf5d85821.jpg"
+  ],
+  "top3_scores": [
+   0.328,
+   0.328,
+   0.323
+  ]
+ },
+ {
+  "caption_id": 353,
+  "caption": "A line of spectators at a race .",
+  "rank": 4,
+  "expected": "3458211052_bb73084398.jpg",
+  "expected_score": 0.287,
+  "top3": [
+   "3500136982_bf7a85531e.jpg",
+   "1917265421_aeccf1ca38.jpg",
+   "2358561039_e215a8d6cd.jpg"
+  ],
+  "top3_scores": [
+   0.332,
+   0.29,
+   0.289
+  ]
+ },
+ {
+  "caption_id": 4172,
+  "caption": "A white birds lands swiftly in the water .",
+  "rank": 2,
+  "expected": "3375070563_3c290a7991.jpg",
+  "expected_score": 0.307,
+  "top3": [
+   "3227148358_f152303584.jpg",
+   "3375070563_3c290a7991.jpg",
+   "3619416477_9d18580a14.jpg"
+  ],
+  "top3_scores": [
+   0.313,
+   0.307,
+   0.287
+  ]
+ },
+ {
+  "caption_id": 2196,
+  "caption": "A group of people gather around a large fountain .",
+  "rank": 2,
+  "expected": "180094434_b0f244832d.jpg",
+  "expected_score": 0.316,
+  "top3": [
+   "3052196390_c59dd24ca8.jpg",
+   "180094434_b0f244832d.jpg",
+   "480505313_2dc686e5db.jpg"
+  ],
+  "top3_scores": [
+   0.316,
+   0.316,
+   0.289
+  ]
+ },
+ {
+  "caption_id": 1070,
+  "caption": "A boy and girl playing with buckets in a lawn sprinkler",
+  "rank": 117,
+  "expected": "2830869109_c4e403eae6.jpg",
+  "expected_score": 0.236,
+  "top3": [
+   "3347666612_659e6e2207.jpg",
+   "3767841911_6678052eb6.jpg",
+   "909191414_1cf5d85821.jpg"
+  ],
+  "top3_scores": [
+   0.368,
+   0.357,
+   0.352
+  ]
+ },
+ {
+  "caption_id": 1811,
+  "caption": "A motorbike jumping a pole .",
+  "rank": 8,
+  "expected": "2289068031_fe26990183.jpg",
+  "expected_score": 0.269,
+  "top3": [
+   "2866254827_9a8f592017.jpg",
+   "2893374123_087f98d58a.jpg",
+   "2100816230_ff866fb352.jpg"
+  ],
+  "top3_scores": [
+   0.304,
+   0.296,
+   0.292
+  ]
+ },
+ {
+  "caption_id": 4513,
+  "caption": "A man with his bike amid a demolished building .",
+  "rank": 2,
+  "expected": "3613424631_3ae537624f.jpg",
+  "expected_score": 0.307,
+  "top3": [
+   "2075321027_c8fcbaf581.jpg",
+   "3613424631_3ae537624f.jpg",
+   "1432179046_8e3d75cf81.jpg"
+  ],
+  "top3_scores": [
+   0.324,
+   0.307,
+   0.27
+  ]
+ },
+ {
+  "caption_id": 2180,
+  "caption": "A boy in a bathing suit stands in water .",
+  "rank": 8,
+  "expected": "2533642917_a5eace85e6.jpg",
+  "expected_score": 0.304,
+  "top3": [
+   "106490881_5a2dd9b7bd.jpg",
+   "2501595799_6316001e89.jpg",
+   "2718024196_3ff660416a.jpg"
+  ],
+  "top3_scores": [
+   0.333,
+   0.331,
+   0.324
+  ]
+ }
+]
