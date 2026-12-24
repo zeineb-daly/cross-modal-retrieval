@@ -1,0 +1,15 @@
+{
+  "seed": 0,
+  "main": {"model": "openai/clip-vit-base-patch32", "template": "caption only"},
+  "templates": {
+    "caption only": "{}",
+    "a photo of": "a photo of {}",
+    "a photo showing": "a photo showing {}",
+    "a drawing of": "a drawing of {}"
+  },
+  "backbones": [
+    "openai/clip-vit-base-patch32",
+    "openai/clip-vit-base-patch16",
+    "openai/clip-vit-large-patch14"
+  ]
+}

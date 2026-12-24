@@ -2,3 +2,5 @@ torch>=2.2
 numpy>=1.26
 Pillow>=10.0
 matplotlib>=3.8
+faiss-cpu>=1.8
+transformers>=4.40

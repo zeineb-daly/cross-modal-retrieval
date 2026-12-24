@@ -6,3 +6,4 @@ pip install -q -r requirements.txt
 python scripts/download_data.py
 python -m tests.test_metrics
 python -m src.train_baseline "$@"
+python -m src.eval_clip "$@"
