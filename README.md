@@ -3,7 +3,7 @@
 Final project, Computer Vision and Deep Learning (MESIIN595126), ESILV DIA 2 – Topic 5.
 Author: Zeineb Daly
 
-**Status:** baseline code ready. CLIP, ablations and failure analysis are not done yet.
+**Status:** baseline trained and evaluated. CLIP, ablations and failure analysis are not done yet.
 
 ## Task
 
@@ -29,6 +29,19 @@ The photos come from Flickr, belong to their authors and are used here for resea
 
 Recall@1/5/10, MRR (mean reciprocal rank) and MedR (median rank), in both directions, on the 1,000 test images and their 5,000 captions.
 
+## Results
+
+Test set: 1,000 images and 5,000 captions.
+
+| Model | Direction | R@1 | R@5 | R@10 | MRR | MedR |
+|---|---|---|---|---|---|---|
+| Baseline | image → text | 6.6 | 19.0 | 27.5 | 0.136 | 38.5 |
+| Baseline | text → image | 5.2 | 17.0 | 26.4 | 0.122 | 36.5 |
+
+A random ranking gives about 1% for R@10. The best validation epoch is 50 out of 60.
+
+![Training curves](results/baseline_curves.png)
+
 ## How to run
 
 ```bash
@@ -38,7 +51,7 @@ bash run.sh          # full training, GPU recommended
 bash run.sh --demo   # small subset, only checks that the code runs
 ```
 
-The script installs the packages, downloads the data (1.1 GB), tests the metrics and trains the baseline.
+The script installs the packages, downloads the data (1.1 GB), tests the metrics and trains the baseline (about 10 minutes on a Tesla T4).
 On Google Colab, open `notebooks/01_baseline.ipynb`. The random seed is fixed in `configs/baseline.json`.
 
 ## References

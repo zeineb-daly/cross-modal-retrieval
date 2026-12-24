@@ -1,0 +1,343 @@
+{
+  "model": "baseline: CNN + GRU from scratch",
+  "demo": false,
+  "test_images": 1000,
+  "best_epoch": 50,
+  "parameters": 3532065,
+  "train_seconds": 592.3,
+  "device": "Tesla T4",
+  "test": {
+    "image_to_text": {
+      "R@1": 6.6,
+      "R@5": 19.0,
+      "R@10": 27.5,
+      "MRR": 0.1356,
+      "MedR": 38.5
+    },
+    "text_to_image": {
+      "R@1": 5.24,
+      "R@5": 17.0,
+      "R@10": 26.44,
+      "MRR": 0.1225,
+      "MedR": 36.5
+    }
+  },
+  "note": "values rounded, from the Colab run of 2026-12-24",
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 5.019,
+      "val_mean_recall": 1.32
+    },
+    {
+      "epoch": 2,
+      "loss": 4.868,
+      "val_mean_recall": 1.76
+    },
+    {
+      "epoch": 3,
+      "loss": 4.745,
+      "val_mean_recall": 2.12
+    },
+    {
+      "epoch": 4,
+      "loss": 4.667,
+      "val_mean_recall": 2.0
+    },
+    {
+      "epoch": 5,
+      "loss": 4.563,
+      "val_mean_recall": 2.54
+    },
+    {
+      "epoch": 6,
+      "loss": 4.478,
+      "val_mean_recall": 3.09
+    },
+    {
+      "epoch": 7,
+      "loss": 4.375,
+      "val_mean_recall": 3.13
+    },
+    {
+      "epoch": 8,
+      "loss": 4.278,
+      "val_mean_recall": 3.43
+    },
+    {
+      "epoch": 9,
+      "loss": 4.204,
+      "val_mean_recall": 4.18
+    },
+    {
+      "epoch": 10,
+      "loss": 4.154,
+      "val_mean_recall": 4.98
+    },
+    {
+      "epoch": 11,
+      "loss": 4.074,
+      "val_mean_recall": 5.16
+    },
+    {
+      "epoch": 12,
+      "loss": 4.008,
+      "val_mean_recall": 6.56
+    },
+    {
+      "epoch": 13,
+      "loss": 3.945,
+      "val_mean_recall": 6.85
+    },
+    {
+      "epoch": 14,
+      "loss": 3.896,
+      "val_mean_recall": 7.28
+    },
+    {
+      "epoch": 15,
+      "loss": 3.848,
+      "val_mean_recall": 6.48
+    },
+    {
+      "epoch": 16,
+      "loss": 3.799,
+      "val_mean_recall": 7.07
+    },
+    {
+      "epoch": 17,
+      "loss": 3.775,
+      "val_mean_recall": 7.18
+    },
+    {
+      "epoch": 18,
+      "loss": 3.683,
+      "val_mean_recall": 8.21
+    },
+    {
+      "epoch": 19,
+      "loss": 3.66,
+      "val_mean_recall": 8.13
+    },
+    {
+      "epoch": 20,
+      "loss": 3.608,
+      "val_mean_recall": 9.24
+    },
+    {
+      "epoch": 21,
+      "loss": 3.578,
+      "val_mean_recall": 8.72
+    },
+    {
+      "epoch": 22,
+      "loss": 3.55,
+      "val_mean_recall": 9.56
+    },
+    {
+      "epoch": 23,
+      "loss": 3.481,
+      "val_mean_recall": 8.44
+    },
+    {
+      "epoch": 24,
+      "loss": 3.459,
+      "val_mean_recall": 10.63
+    },
+    {
+      "epoch": 25,
+      "loss": 3.449,
+      "val_mean_recall": 10.17
+    },
+    {
+      "epoch": 26,
+      "loss": 3.388,
+      "val_mean_recall": 11.95
+    },
+    {
+      "epoch": 27,
+      "loss": 3.363,
+      "val_mean_recall": 12.05
+    },
+    {
+      "epoch": 28,
+      "loss": 3.315,
+      "val_mean_recall": 11.19
+    },
+    {
+      "epoch": 29,
+      "loss": 3.277,
+      "val_mean_recall": 12.57
+    },
+    {
+      "epoch": 30,
+      "loss": 3.24,
+      "val_mean_recall": 11.83
+    },
+    {
+      "epoch": 31,
+      "loss": 3.205,
+      "val_mean_recall": 10.32
+    },
+    {
+      "epoch": 32,
+      "loss": 3.176,
+      "val_mean_recall": 13.57
+    },
+    {
+      "epoch": 33,
+      "loss": 3.179,
+      "val_mean_recall": 13.34
+    },
+    {
+      "epoch": 34,
+      "loss": 3.138,
+      "val_mean_recall": 13.76
+    },
+    {
+      "epoch": 35,
+      "loss": 3.11,
+      "val_mean_recall": 12.95
+    },
+    {
+      "epoch": 36,
+      "loss": 3.08,
+      "val_mean_recall": 14.64
+    },
+    {
+      "epoch": 37,
+      "loss": 3.041,
+      "val_mean_recall": 14.83
+    },
+    {
+      "epoch": 38,
+      "loss": 2.996,
+      "val_mean_recall": 14.37
+    },
+    {
+      "epoch": 39,
+      "loss": 2.941,
+      "val_mean_recall": 14.92
+    },
+    {
+      "epoch": 40,
+      "loss": 2.928,
+      "val_mean_recall": 15.03
+    },
+    {
+      "epoch": 41,
+      "loss": 2.914,
+      "val_mean_recall": 15.59
+    },
+    {
+      "epoch": 42,
+      "loss": 2.877,
+      "val_mean_recall": 15.84
+    },
+    {
+      "epoch": 43,
+      "loss": 2.847,
+      "val_mean_recall": 16.71
+    },
+    {
+      "epoch": 44,
+      "loss": 2.823,
+      "val_mean_recall": 16.17
+    },
+    {
+      "epoch": 45,
+      "loss": 2.796,
+      "val_mean_recall": 15.74
+    },
+    {
+      "epoch": 46,
+      "loss": 2.802,
+      "val_mean_recall": 16.59
+    },
+    {
+      "epoch": 47,
+      "loss": 2.76,
+      "val_mean_recall": 16.62
+    },
+    {
+      "epoch": 48,
+      "loss": 2.738,
+      "val_mean_recall": 16.61
+    },
+    {
+      "epoch": 49,
+      "loss": 2.747,
+      "val_mean_recall": 17.17
+    },
+    {
+      "epoch": 50,
+      "loss": 2.676,
+      "val_mean_recall": 17.45
+    },
+    {
+      "epoch": 51,
+      "loss": 2.707,
+      "val_mean_recall": 17.08
+    },
+    {
+      "epoch": 52,
+      "loss": 2.689,
+      "val_mean_recall": 17.45
+    },
+    {
+      "epoch": 53,
+      "loss": 2.673,
+      "val_mean_recall": 17.37
+    },
+    {
+      "epoch": 54,
+      "loss": 2.662,
+      "val_mean_recall": 17.26
+    },
+    {
+      "epoch": 55,
+      "loss": 2.612,
+      "val_mean_recall": 17.21
+    },
+    {
+      "epoch": 56,
+      "loss": 2.634,
+      "val_mean_recall": 17.41
+    },
+    {
+      "epoch": 57,
+      "loss": 2.611,
+      "val_mean_recall": 17.29
+    },
+    {
+      "epoch": 58,
+      "loss": 2.615,
+      "val_mean_recall": 17.32
+    },
+    {
+      "epoch": 59,
+      "loss": 2.617,
+      "val_mean_recall": 17.31
+    },
+    {
+      "epoch": 60,
+      "loss": 2.613,
+      "val_mean_recall": 17.22
+    }
+  ],
+  "config": {
+    "seed": 0,
+    "image_size": 128,
+    "crop_size": 112,
+    "embed_dim": 256,
+    "word_dim": 256,
+    "min_word_count": 5,
+    "max_words": 30,
+    "batch_size": 128,
+    "epochs": 60,
+    "lr": 0.001,
+    "weight_decay": 0.05,
+    "dropout": 0.3,
+    "patience": 15
+  }
+}

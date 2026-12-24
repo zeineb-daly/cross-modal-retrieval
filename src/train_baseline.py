@@ -138,7 +138,7 @@ def main():
 
     print(f"\nbest epoch {best_epoch}, trained in {train_time:.0f} s. Test set ({len(images['test'])} images):")
     for direction, m in result.items():
-        print(f"{direction:14s} R@1 {m['R@1']:5.1f}  R@5 {m['R@5']:5.1f}  R@10 {m['R@10']:5.1f}  MRR {m['MRR']:.3f}  MedR {m['MedR']:.0f}")
+        print(f"{direction:14s} R@1 {m['R@1']:5.1f}  R@5 {m['R@5']:5.1f}  R@10 {m['R@10']:5.1f}  MRR {m['MRR']:.3f}  MedR {m['MedR']:.1f}")
 
 
 if __name__ == "__main__":
